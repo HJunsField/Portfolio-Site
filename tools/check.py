@@ -37,7 +37,7 @@ ref=json.loads((ROOT/"tools/source-version.json").read_text())
 current=hashlib.sha256(built).hexdigest()
 print("Standalone checksum:", current)
 if current!=ref["expected_standalone_sha256"]:
-    print("NOTE: standalone differs from the v21-public.1 baseline; review intended changes.")
+    print("NOTE: standalone differs from the recorded source-version checksum; review intended changes.")
 if issues:
     print("\n".join(issues));raise SystemExit(1)
 print(f"PASS: {len(manifest)} assets, local documentation links, public lab labels and standalone build.")

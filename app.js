@@ -1,4 +1,4 @@
-const pages={"portfolio": "<a class=\"skip\" href=\"#main\">본문으로</a><header class=\"atlasbar\"><a class=\"wordmark\" href=\"index.html\">HOJUN</a><nav aria-label=\"주 메뉴\"><a href=\"portfolio.html\" aria-current=\"page\">PORTFOLIO</a><a href=\"portfolio.html#about\">ABOUT</a></nav><button class=\"motion\" aria-pressed=\"true\">MOTION ON</button><div class=\"progress\"></div></header><div class=\"spread\"><aside class=\"side\"><a class=\"side-title\" href=\"portfolio.html\">ATLAS <i>/</i><br> PORTFOLIO</a><nav aria-label=\"프로젝트 목록\"><a href=\"portfolio.html\">01 &nbsp; OVERVIEW</a><a href=\"project.html?id=packet-tracer\">02 &nbsp; NETWORK</a><a href=\"project.html?id=windows-ad\">03 &nbsp; WINDOWS</a><a href=\"project.html?id=linux-web\">04 &nbsp; LINUX</a><a href=\"project.html?id=aws-infrastructure\">05 &nbsp; AWS</a><a href=\"portfolio.html#about\">06 &nbsp; ABOUT</a></nav><img class=\"side-art\" src=\"assets/atlas-atlas-sidebar.webp\" alt=\"\"></aside><main class=\"content\" id=\"main\"><section class=\"chapter\" id=\"projects\"><div class=\"sectionhead\"><div><h1 class=\"index-title\">PORTFOLIO</h1></div></div><div class=\"projectlist\" id=\"projectlist\"></div></section>\n<section class=\"chapter\" id=\"about\"><div class=\"sectionhead\"><div><p class=\"eyebrow\">IDENTITY / HOJUN</p><h2>About me.</h2></div></div><div class=\"profile-grid\"><div><h3>이호준</h3><p id=\"introcopy\"></p><a class=\"btn\" href=\"portfolio.html\">PROJECT INDEX</a></div></div></section><section class=\"chapter\" id=\"journey\"><div class=\"sectionhead\"><div><p class=\"eyebrow\">JOURNEY</p><h2>Learning<br>ledger.</h2></div></div><ul class=\"ledger\" id=\"timeline\"></ul></section><section class=\"chapter\" id=\"contact\"><div class=\"sectionhead\"><div><p class=\"eyebrow\">CONTACT</p><h2>Let's connect.</h2></div><p>공개 연락처와 이력서 링크는 제공 후 추가할 예정입니다.</p></div><a class=\"btn\" href=\"portfolio.html\">RETURN TO INDEX</a></section></main></div><footer class=\"pagefoot\"><span>HOJUN / ATLAS MONOGRAPH</span><a href=\"portfolio.html\">RETURN TO INDEX</a></footer>", "project": "<a class=\"skip\" href=\"#main\">본문으로</a><header class=\"atlasbar\"><a class=\"wordmark\" href=\"index.html\">HOJUN</a><nav aria-label=\"주 메뉴\"><a href=\"portfolio.html\" aria-current=\"page\">PORTFOLIO</a><a href=\"portfolio.html#about\">ABOUT</a></nav><button class=\"motion\" aria-pressed=\"true\">MOTION ON</button><div class=\"progress\"></div></header><div class=\"spread\"><aside class=\"side\"><a class=\"side-title\" href=\"portfolio.html\">ATLAS <i>/</i><br> PORTFOLIO</a><nav aria-label=\"프로젝트 목록\"><a href=\"portfolio.html\">01 &nbsp; OVERVIEW</a><a href=\"project.html?id=packet-tracer\">02 &nbsp; NETWORK</a><a href=\"project.html?id=windows-ad\">03 &nbsp; WINDOWS</a><a href=\"project.html?id=linux-web\">04 &nbsp; LINUX</a><a href=\"project.html?id=aws-infrastructure\">05 &nbsp; AWS</a><a href=\"portfolio.html#about\">06 &nbsp; ABOUT</a></nav><img class=\"side-art\" src=\"assets/atlas-atlas-sidebar.webp\" alt=\"\"></aside><main class=\"content\" id=\"main\"><div id=\"case\"></div></main></div><footer class=\"pagefoot\"><span>HOJUN / ATLAS MONOGRAPH</span><a href=\"portfolio.html\">RETURN TO INDEX</a></footer>", "index": "<a class=\"skip\" href=\"#main\">본문으로</a><header class=\"atlasbar\"><a class=\"wordmark\" href=\"index.html\">HOJUN</a><nav aria-label=\"주 메뉴\"><a href=\"portfolio.html\">PORTFOLIO</a><a href=\"portfolio.html#about\">ABOUT</a></nav><button class=\"motion\" aria-pressed=\"true\">MOTION ON</button></header><main id=\"main\" class=\"cover\"><div class=\"cover-copy cover-draft\"><div class=\"cover-name\"><p class=\"kicker\">INFRASTRUCTURE &amp; SECURITY</p><h1>UNSEEN<span>.</span></h1><p class=\"draft-sub\"><span>Engineering</span><span>the invisible.</span></p></div><div class=\"draft-index\"><span>01 / NETWORK</span><span>02 / SYSTEM</span><span>03 / LINUX</span><span>04 / CLOUD</span></div><a class=\"btn\" href=\"portfolio.html\">ENTER <span aria-hidden=\"true\">→</span></a></div><div class=\"cover-art\"><svg id=\"atlas-scene\" viewBox=\"0 0 1536 1024\" preserveAspectRatio=\"xMaxYMax slice\" role=\"img\" aria-label=\"산악 단면 인프라에서 기술자들이 대화하고, 커피를 마시고, 장비를 점검하며 통로를 이동하는 건축 콘셉트 삽화\"><image href=\"assets/atlas-hero.webp\" width=\"1536\" height=\"1024\"/><g id=\"crew-layer\"></g></svg></div><span class=\"cover-caption caption\">UNSEEN / HOJUN</span></main><footer class=\"pagefoot\"><span>HOJUN · NETWORK / INFRASTRUCTURE / SECURITY</span><span>UNSEEN</span></footer>"};function initPage(){const profile = {
+const pages={"portfolio": "<a class=\"skip\" href=\"#main\">본문으로</a><header class=\"atlasbar\"><a class=\"wordmark\" href=\"index.html\">HOJUN</a><nav aria-label=\"주 메뉴\"><a href=\"portfolio.html\" aria-current=\"page\">PORTFOLIO</a><a href=\"portfolio.html#about\">ABOUT</a></nav><button class=\"motion\" aria-pressed=\"true\">MOTION ON</button><div class=\"progress\"></div></header><div class=\"spread\"><aside class=\"side\"><a class=\"side-title\" href=\"portfolio.html\">ATLAS <i>/</i><br> PORTFOLIO</a><nav aria-label=\"프로젝트 목록\"><a href=\"portfolio.html\">01 &nbsp; OVERVIEW</a><a href=\"project.html?id=packet-tracer\">02 &nbsp; NETWORK</a><a href=\"project.html?id=windows-ad\">03 &nbsp; WINDOWS</a><a href=\"project.html?id=linux-web\">04 &nbsp; LINUX</a><a href=\"project.html?id=aws-infrastructure\">05 &nbsp; AWS</a><a href=\"portfolio.html#about\">06 &nbsp; ABOUT</a></nav><img class=\"side-art\" src=\"assets/atlas-atlas-sidebar.webp\" alt=\"\"></aside><main class=\"content\" id=\"main\"><section class=\"chapter\" id=\"projects\"><div class=\"sectionhead\"><div><h1 class=\"index-title\">PORTFOLIO</h1></div></div><div class=\"projectlist\" id=\"projectlist\"></div></section>\n<section class=\"chapter\" id=\"about\"><div class=\"sectionhead\"><div><p class=\"eyebrow\">IDENTITY / HOJUN</p><h2>About me.</h2></div></div><div class=\"profile-grid\"><div><h3>이호준</h3><p id=\"introcopy\"></p><a class=\"btn\" href=\"portfolio.html\">PROJECT INDEX</a></div></div></section><section class=\"chapter\" id=\"journey\"><div class=\"sectionhead\"><div><p class=\"eyebrow\">JOURNEY</p><h2>Learning<br>ledger.</h2></div></div><ul class=\"ledger\" id=\"timeline\"></ul></section><section class=\"chapter\" id=\"contact\"><div class=\"sectionhead\"><div><p class=\"eyebrow\">CONTACT</p><h2>Let's connect.</h2></div><p>공개 연락처와 이력서 링크는 제공 후 추가할 예정입니다.</p></div><a class=\"btn\" href=\"portfolio.html\">RETURN TO INDEX</a></section></main></div><footer class=\"pagefoot\"><span>HOJUN / ATLAS MONOGRAPH</span><a href=\"portfolio.html\">RETURN TO INDEX</a></footer>", "project": "<a class=\"skip\" href=\"#main\">본문으로</a><header class=\"atlasbar\"><a class=\"wordmark\" href=\"index.html\">HOJUN</a><nav aria-label=\"주 메뉴\"><a href=\"portfolio.html\" aria-current=\"page\">PORTFOLIO</a><a href=\"portfolio.html#about\">ABOUT</a></nav><button class=\"motion\" aria-pressed=\"true\">MOTION ON</button><div class=\"progress\"></div></header><div class=\"spread\"><aside class=\"side\"><a class=\"side-title\" href=\"portfolio.html\">ATLAS <i>/</i><br> PORTFOLIO</a><nav aria-label=\"프로젝트 목록\"><a href=\"portfolio.html\">01 &nbsp; OVERVIEW</a><a href=\"project.html?id=packet-tracer\">02 &nbsp; NETWORK</a><a href=\"project.html?id=windows-ad\">03 &nbsp; WINDOWS</a><a href=\"project.html?id=linux-web\">04 &nbsp; LINUX</a><a href=\"project.html?id=aws-infrastructure\">05 &nbsp; AWS</a><a href=\"portfolio.html#about\">06 &nbsp; ABOUT</a></nav><img class=\"side-art\" src=\"assets/atlas-atlas-sidebar.webp\" alt=\"\"></aside><main class=\"content\" id=\"main\"><div id=\"case\"></div></main></div><footer class=\"pagefoot\"><span>HOJUN / ATLAS MONOGRAPH</span><a href=\"portfolio.html\">RETURN TO INDEX</a></footer>", "index": "<a class=\"skip\" href=\"#main\">본문으로</a><header class=\"atlasbar\"><a class=\"wordmark\" href=\"index.html\">HOJUN</a><nav aria-label=\"주 메뉴\"><a href=\"portfolio.html\">PORTFOLIO</a><a href=\"portfolio.html#about\">ABOUT</a></nav><button class=\"motion\" aria-pressed=\"true\">MOTION ON</button></header><main id=\"main\" class=\"cover\"><div class=\"cover-copy cover-draft\"><div class=\"cover-name\"><p class=\"kicker\">INFRASTRUCTURE &amp; SECURITY</p><h1>UNSEEN<span>.</span></h1><p class=\"draft-sub\"><span>Engineering</span><span>the invisible.</span></p></div><div class=\"draft-index\"><span>01 / NETWORK</span><span>02 / SYSTEM</span><span>03 / LINUX</span><span>04 / CLOUD</span></div><a class=\"btn\" href=\"portfolio.html\">ENTER <span aria-hidden=\"true\">→</span></a></div><div class=\"cover-art\"><svg id=\"atlas-scene\" viewBox=\"0 0 1536 1024\" preserveAspectRatio=\"xMaxYMax slice\" role=\"img\" aria-label=\"산악 단면 인프라에서 기술자들이 대화하고, 커피를 마시고, 장비를 점검하며 통로를 이동하는 건축 콘셉트 삽화\"><image href=\"__ATLAS_HERO__\" width=\"1536\" height=\"1024\"/><g id=\"crew-layer\"></g></svg></div><span class=\"cover-caption caption\">UNSEEN / HOJUN</span></main><footer class=\"pagefoot\"><span>HOJUN · NETWORK / INFRASTRUCTURE / SECURITY</span><span>UNSEEN</span></footer>"};function initPage(){const profile = {
   name: '이호준',
   focus: '정보보안 · 네트워크 · 인프라 · 클라우드',
   introduction: 'Cisco Packet Tracer로 네트워크를 실습하고, Windows Server Active Directory 프로젝트를 진행했습니다. 두 실습을 바탕으로 정보보안·네트워크·인프라·클라우드 엔지니어 직무를 준비하고 있습니다.',
@@ -115,10 +115,47 @@ const progress=$('.progress');function update(){if(progress){const max=document.
 // Static cover and normal links; independent crew animation lives in crew.js.
 })();
 }
-window.ATLAS_ASSETS={"rail-shuttle-perspective":"assets/crew/rail-shuttle-perspective.webp","walk2": "assets/crew/walk2.webp", "descend3": "assets/crew/descend3.webp", "alt-walk1": "assets/crew/alt-walk1.webp", "idle2": "assets/crew/idle2.webp", "walk5": "assets/crew/walk5.webp", "idle3": "assets/crew/idle3.webp", "climb2": "assets/crew/climb2.webp", "descend0": "assets/crew/descend0.webp", "alt-walk3": "assets/crew/alt-walk3.webp", "idle6": "assets/crew/idle6.webp", "rack0": "assets/crew/rack0.webp", "idle1": "assets/crew/idle1.webp", "descend2": "assets/crew/descend2.webp", "inspect": "assets/crew/inspect.webp", "talk-a": "assets/crew/talk-a.webp", "coffee": "assets/crew/coffee.webp", "alt-walk0": "assets/crew/alt-walk0.webp", "descend4": "assets/crew/descend4.webp", "car-in": "assets/crew/car-in.webp", "descend5": "assets/crew/descend5.webp", "idle5": "assets/crew/idle5.webp", "walk4": "assets/crew/walk4.webp", "climb3": "assets/crew/climb3.webp", "stride": "assets/crew/stride.webp", "tech-new": "assets/crew/tech-new.webp", "climb1": "assets/crew/climb1.webp", "tech-walk1": "assets/crew/tech-walk1.webp", "alt-walk2": "assets/crew/alt-walk2.webp", "car-out": "assets/crew/car-out.webp", "idle0": "assets/crew/idle0.webp", "walk6": "assets/crew/walk6.webp", "rack2": "assets/crew/rack2.webp", "rack1": "assets/crew/rack1.webp", "stairs-down": "assets/crew/stairs-down.webp", "tech-walk0": "assets/crew/tech-walk0.webp", "descend6": "assets/crew/descend6.webp", "clipboard": "assets/crew/clipboard.webp", "man-new": "assets/crew/man-new.webp", "woman-new": "assets/crew/woman-new.webp", "walk3": "assets/crew/walk3.webp", "talk-b": "assets/crew/talk-b.webp", "climb0": "assets/crew/climb0.webp", "phone": "assets/crew/phone.webp", "tech-walk2": "assets/crew/tech-walk2.webp", "rack3": "assets/crew/rack3.webp", "stairs-up": "assets/crew/stairs-up.webp", "tech-walk3": "assets/crew/tech-walk3.webp", "walk7": "assets/crew/walk7.webp", "idle7": "assets/crew/idle7.webp", "descend1": "assets/crew/descend1.webp", "check": "assets/crew/check.webp", "idle4": "assets/crew/idle4.webp", "descend7": "assets/crew/descend7.webp", "walk0": "assets/crew/walk0.webp", "walk1": "assets/crew/walk1.webp"};function startCrew(){(()=>{'use strict';
+window.ATLAS_ASSETS={"rail-shuttle-perspective":"assets/crew/rail-shuttle-perspective.webp","walk2": "assets/crew/walk2.webp", "descend3": "assets/crew/descend3.webp", "alt-walk1": "assets/crew/alt-walk1.webp", "idle2": "assets/crew/idle2.webp", "walk5": "assets/crew/walk5.webp", "idle3": "assets/crew/idle3.webp", "climb2": "assets/crew/climb2.webp", "descend0": "assets/crew/descend0.webp", "alt-walk3": "assets/crew/alt-walk3.webp", "idle6": "assets/crew/idle6.webp", "rack0": "assets/crew/rack0.webp", "idle1": "assets/crew/idle1.webp", "descend2": "assets/crew/descend2.webp", "inspect": "assets/crew/inspect.webp", "talk-a": "assets/crew/talk-a.webp", "coffee": "assets/crew/coffee.webp", "alt-walk0": "assets/crew/alt-walk0.webp", "descend4": "assets/crew/descend4.webp", "car-in": "assets/crew/car-in.webp", "descend5": "assets/crew/descend5.webp", "idle5": "assets/crew/idle5.webp", "walk4": "assets/crew/walk4.webp", "climb3": "assets/crew/climb3.webp", "stride": "assets/crew/stride.webp", "tech-new": "assets/crew/tech-new.webp", "climb1": "assets/crew/climb1.webp", "tech-walk1": "assets/crew/tech-walk1.webp", "alt-walk2": "assets/crew/alt-walk2.webp", "car-out": "assets/crew/car-out.webp", "idle0": "assets/crew/idle0.webp", "walk6": "assets/crew/walk6.webp", "rack2": "assets/crew/rack2.webp", "rack1": "assets/crew/rack1.webp", "stairs-down": "assets/crew/stairs-down.webp", "tech-walk0": "assets/crew/tech-walk0.webp", "descend6": "assets/crew/descend6.webp", "clipboard": "assets/crew/clipboard.webp", "man-new": "assets/crew/man-new.webp", "woman-new": "assets/crew/woman-new.webp", "walk3": "assets/crew/walk3.webp", "talk-b": "assets/crew/talk-b.webp", "climb0": "assets/crew/climb0.webp", "phone": "assets/crew/phone.webp", "tech-walk2": "assets/crew/tech-walk2.webp", "rack3": "assets/crew/rack3.webp", "stairs-up": "assets/crew/stairs-up.webp", "tech-walk3": "assets/crew/tech-walk3.webp", "walk7": "assets/crew/walk7.webp", "idle7": "assets/crew/idle7.webp", "descend1": "assets/crew/descend1.webp", "check": "assets/crew/check.webp", "idle4": "assets/crew/idle4.webp", "descend7": "assets/crew/descend7.webp", "walk0": "assets/crew/walk0.webp", "walk1": "assets/crew/walk1.webp"};// Responsive image variants preserve the same source artwork and viewBox geometry.
+// The portable build embeds originals; it never fetches the modular-only variants.
+const heroOriginal={width:1536,href:'assets/atlas-hero.webp'};
+const heroVariants=[
+ {width:768,href:'assets/responsive/atlas-hero-768.webp'},
+ {width:1152,href:'assets/responsive/atlas-hero-1152.webp'}
+];
+const railVariants=[
+ {width:440,href:'assets/responsive/rail-shuttle-440.webp'},
+ {width:720,href:'assets/responsive/rail-shuttle-720.webp'}
+];
+const pixelRatio=()=>Math.max(1,window.devicePixelRatio||1);
+const smallCover=()=>matchMedia('(max-width:760px)').matches;
+function chooseImage(original,variants,required){
+ if(original.href.startsWith('data:'))return original;
+ return variants.find(v=>v.width>=required)||original;
+}
+function initialHero(){
+ // Use the more demanding dimension when desktop SVG is cropped. Actual
+ // element size is checked again on resize; high-DPR keeps the original.
+ const width=smallCover()?innerWidth:Math.max(innerWidth*.70,Math.max(0,innerHeight-90)*1.5);
+ return chooseImage(heroOriginal,heroVariants,Math.ceil(width*pixelRatio()*1.08));
+}
+function startCrew(initialHeroAsset){(()=>{'use strict';
 const scene=document.querySelector('#atlas-scene'),layer=document.querySelector('#crew-layer');if(!scene||!layer)return;
 const NS='http://www.w3.org/2000/svg',asset=window.ATLAS_ASSETS||{};
 const url=n=>asset[n]||'assets/crew/'+n+'.webp';
+ const railOriginal={width:1100,href:url('rail-shuttle-perspective')};
+ function sceneScale(){
+   const box=scene.getBoundingClientRect();
+   const x=box.width/1536,y=box.height/1024;
+   return Math.max(0,smallCover()?Math.min(x,y):Math.max(x,y));
+ }
+ function railForScene(){
+   return chooseImage(railOriginal,railVariants,Math.ceil(sceneScale()*174*pixelRatio()*1.25));
+ }
+ function heroForScene(){
+   return chooseImage(heroOriginal,heroVariants,Math.ceil(sceneScale()*1536*pixelRatio()*1.08));
+ }
+ const writeAttr=(node,name,value)=>{if(node.getAttribute(name)!==value)node.setAttribute(name,value)};
+
 const make=(n,a)=>{const e=document.createElementNS(NS,n);for(const [k,v] of Object.entries(a))e.setAttribute(k,v);return e};
 const walk=Array.from({length:8},(_,i)=>'walk'+i);
 const crewTints=[
@@ -131,10 +168,10 @@ const crewTints=[
 let crewCount=0;
 function person(name,h,path,opts={}){
  h=Math.round(h*1.50);
- const root=make('g',{'class':'crew-person','aria-hidden':'true'}),shadow=make('ellipse',{'class':'crew-shadow',rx:h*.18,ry:h*.045}),body=make('g',{}),img=make('image',{'class':'crew-sprite',href:url(name),x:-h,y:-h,width:h*2,height:h,preserveAspectRatio:'xMidYMax meet'});
+ const root=make('g',{'class':'crew-person','aria-hidden':'true'}),shadow=make('ellipse',{'class':'crew-shadow',rx:h*.18,ry:h*.045}),body=make('g',{}),img=make('image',{'class':'crew-sprite',x:-h,y:-h,width:h*2,height:h,preserveAspectRatio:'xMidYMax meet'});
  img.style.filter=crewTints[crewCount++%crewTints.length];
  body.append(img);root.append(shadow,body);layer.append(root);
- return {name,h,path,root,body,img,idx:0,u:0,dir:1,face:opts.face||1,phase:opts.phase||0,delay:opts.delay||0,speed:opts.speed||15,travel:0,kind:opts.kind||'idle',cycle:opts.cycle||walk,current:name,style:opts.style||1,action:'stand',idleTime:0,pair:opts.pair||null};
+ return {name,h,path,root,body,img,idx:0,u:0,dir:1,face:opts.face||1,phase:opts.phase||0,delay:opts.delay||0,speed:opts.speed||15,travel:0,kind:opts.kind||'idle',cycle:opts.cycle||walk,current:null,lastRoot:'',lastBody:'',style:opts.style||1,action:'stand',idleTime:0,pair:opts.pair||null};
 }
 // Every route is traced on the visible walkable floor, away from equipment footprints.
 // Third coordinate is local perspective scale; fourth is optional pause duration.
@@ -173,12 +210,41 @@ for(const y of [941,949]){
 railLayer.append(track);
 const shuttle=make('g',{});railLayer.append(shuttle);scene.insertBefore(railLayer,layer);
 const trainShadow=make('ellipse',{cx:87,cy:-1,rx:83,ry:2.8,fill:'#302e28',opacity:'.35',transform:'skewY(-13.06)'});shuttle.append(trainShadow);
-const trainSprite=make('image',{href:url('rail-shuttle-perspective'),x:0,y:-66.1,width:174,height:62.74,preserveAspectRatio:'none',transform:'skewY(-4.0)'});
+let activeRail=railForScene(),activeHeroAsset=initialHeroAsset;
+const trainSprite=make('image',{href:activeRail.href,x:0,y:-66.1,width:174,height:62.74,preserveAspectRatio:'none',transform:'skewY(-4.0)'});
 trainSprite.style.filter='sepia(.08) saturate(.85) contrast(1.01) brightness(.97)';
 shuttle.append(trainSprite);
 // Reuse the existing illustration, not a synthetic rail, for foreground occlusion.
-const baseArt=scene.querySelector(':scope > image');
-if(baseArt){const foreground=baseArt.cloneNode(false);foreground.setAttribute('clip-path','url(#bridge-foreground-clip)');foreground.setAttribute('aria-hidden','true');foreground.setAttribute('pointer-events','none');scene.insertBefore(foreground,layer);}
+const baseArt=scene.querySelector(':scope > image');let foreground=null;
+if(baseArt){foreground=baseArt.cloneNode(false);foreground.setAttribute('clip-path','url(#bridge-foreground-clip)');foreground.setAttribute('aria-hidden','true');foreground.setAttribute('pointer-events','none');scene.insertBefore(foreground,layer);}
+function paintHero(chosen){
+ activeHeroAsset=chosen;
+ if(baseArt)writeAttr(baseArt,'href',chosen.href);
+ if(foreground)writeAttr(foreground,'href',chosen.href);
+}
+function paintRail(chosen){activeRail=chosen;writeAttr(trainSprite,'href',chosen.href)}
+baseArt?.addEventListener('error',()=>{if(activeHeroAsset.href!==heroOriginal.href)paintHero(heroOriginal)});
+trainSprite.addEventListener('error',()=>{if(activeRail.href!==railOriginal.href)paintRail(railOriginal)});
+// Upgrade only when resolution grows; do not re-download lower resolutions
+// on orientation/resize. Keep the displayed image until the upgrade loads.
+ const pendingUpgrades=new Map();
+ function upgrade(kind,chosen,current,paint){
+   if(chosen.width<=current.width||pendingUpgrades.get(kind)?.width>=chosen.width)return;
+   const image=new Image();pendingUpgrades.set(kind,chosen);
+   image.onload=()=>{
+     if(pendingUpgrades.get(kind)!==chosen||!scene.isConnected)return;
+     pendingUpgrades.delete(kind);paint(chosen);
+   };
+   image.onerror=()=>{if(pendingUpgrades.get(kind)===chosen)pendingUpgrades.delete(kind)};
+   image.src=chosen.href;
+ }
+ function upgradeResolution(){
+   if(document.hidden||!scene.isConnected)return;
+   upgrade('hero',heroForScene(),activeHeroAsset,paintHero);
+   upgrade('rail',railForScene(),activeRail,paintRail);
+ }
+ let lastTrainTransform='';
+
 function renderTrain(t){
  const cycle=(t+17.3)%49;
  const start=-250,end=615,inTime=(end-start)/35,outTime=(end-start)/45;
@@ -188,22 +254,56 @@ function renderTrain(t){
  else x=Math.max(start,end-(cycle-inTime-3.5)*45);
  // Image-space perspective: bridge deck ascends from left to tunnel.
  const y=951-.232*x;
- shuttle.setAttribute('transform','translate('+x.toFixed(2)+' '+y.toFixed(2)+')');
+ const transform='translate('+x.toFixed(2)+' '+y.toFixed(2)+')';
+ if(lastTrainTransform!==transform){shuttle.setAttribute('transform',transform);lastTrainTransform=transform;}
 }
 
 const poses={stand:['idle0'],talk:['idle1','idle2'],phone:['idle3','idle4'],read:['idle5'],inspect:['idle6','idle7'],rack:['rack0','rack1','rack2','rack3']};
-for(const n of new Set(crew.flatMap(p=>[p.name,...p.cycle]).concat(Object.values(poses).flat()))){const i=new Image();i.src=url(n)}
-function sprite(p,n){if(p.current!==n){p.img.setAttribute('href',url(n));p.current=n}}
+// Request only visible initial poses, then warm movement frames after paint.
+ // Idle/action frames are loaded on demand; retain the current sprite until
+ // a new frame is ready. Never change route, phase, duration or movement speed.
+ const spriteLoads=new Map();let initializing=true,warmupDone=false,warmupId=null,warmupKind='';
+ function loadSprite(n){
+   if(spriteLoads.has(n))return spriteLoads.get(n);
+   const image=new Image(),entry={image,ready:false};spriteLoads.set(n,entry);
+   image.decoding='async';image.onload=()=>{entry.ready=true};
+   image.onerror=()=>{entry.failed=true};
+   image.src=url(n);return entry;
+ }
+ function sprite(p,n){
+   if(p.current===n)return;
+   const entry=loadSprite(n);
+   if(!initializing&&p.current&&!entry.ready)return;
+   p.img.setAttribute('href',url(n));p.current=n;
+ }
+ function cancelWarmup(){
+   if(warmupId===null)return;
+   if(warmupKind==='idle')cancelIdleCallback(warmupId);else clearTimeout(warmupId);
+   warmupId=null;
+ }
+ function scheduleWarmup(){
+   if(warmupDone||warmupId!==null||!active())return;
+   const run=()=>{
+     warmupId=null;if(!active())return;warmupDone=true;
+     for(const n of new Set([...walk,...poses.rack]))loadSprite(n);
+   };
+   if(typeof requestIdleCallback==='function'&&typeof cancelIdleCallback==='function'){
+     warmupKind='idle';warmupId=requestIdleCallback(run,{timeout:500});
+   }else{warmupKind='timer';warmupId=setTimeout(run,150)}
+ }
+
 function render(p,t,moving){
  const a=p.path[p.idx],b=p.path[p.idx+p.dir]||a,k=p.u;
  const x=a[0]+(b[0]-a[0])*k,y=a[1]+(b[1]-a[1])*k,s=a[2]+(b[2]-a[2])*k;
  let bob=0,tilt=0;
  if(moving){const f=Math.floor(t*9+p.phase)%walk.length;sprite(p,walk[f]);bob=Math.sin(t*18+p.phase)*.65}
- else if(p.path.length>1){const stop=k===0?a:k===1?b:null;const working=p.action==='rack'&&stop?.[4]==='rack';if(working)p.face=stop[5];const seq=poses[p.action==='rack'&&!working?'stand':p.action]||poses.stand;sprite(p,seq[Math.floor(p.idleTime*.8+p.phase)%seq.length]);tilt=Math.sin(p.idleTime*1.4+p.phase)*.65}
+ else if(p.path.length>1){const stop=k===0?a:k===1?b:null;const working=p.action==='rack'&&stop?.[4]==='rack';if(working)p.face=stop[5];const seq=poses[p.action==='rack'&&!working?'stand':p.action]||poses.stand;if(!initializing&&active())for(const n of seq)loadSprite(n);sprite(p,seq[Math.floor(p.idleTime*.8+p.phase)%seq.length]);tilt=Math.sin(p.idleTime*1.4+p.phase)*.65}
  else if(p.name==='rack0'){sprite(p,poses.rack[Math.floor(t*.8+p.phase)%4]);} else if(p.kind==='idle'||p.kind==='talk'||p.kind==='check'||p.kind==='phone'||p.kind==='coffee'){tilt=Math.sin(t*.9+p.phase)*(p.kind==='talk'?1.5:0.7)}
  // Pausing deliberately retains the same character and outfit; never swaps to a clipboard person.
- p.root.setAttribute('transform',`translate(${x} ${y}) scale(${s})`);
- p.body.setAttribute('transform',`translate(0 ${bob}) scale(${p.face*p.style} 1) rotate(${tilt})`);
+ const rootTransform=`translate(${x} ${y}) scale(${s})`;
+ const bodyTransform=`translate(0 ${bob}) scale(${p.face*p.style} 1) rotate(${tilt})`;
+ if(rootTransform!==p.lastRoot){p.root.setAttribute('transform',rootTransform);p.lastRoot=rootTransform;}
+ if(bodyTransform!==p.lastBody){p.body.setAttribute('transform',bodyTransform);p.lastBody=bodyTransform;}
 }
 function pairAdvance(p,t){
  const local=(t+5.3)%40,start=p.path[0],meet=p.path[1],rack=p.path[2],heading=start[0]<meet[0]?1:-1;
@@ -230,11 +330,21 @@ function advance(p,dt,t){
  render(p,t,p.delay<=0);
 }
 const reduced=matchMedia('(prefers-reduced-motion:reduce)');let raf=0,last=0,time=0;
-const active=()=>!document.hidden&&!document.body.classList.contains('motion-off')&&!reduced.matches;
+const active=()=>scene.isConnected&&!document.hidden&&!document.body.classList.contains('motion-off')&&!reduced.matches;
 function loop(now){raf=0;if(!active())return;const dt=last?Math.min(.05,(now-last)/1000):0;last=now;time+=dt;for(const p of crew)advance(p,dt,time);renderTrain(time);raf=requestAnimationFrame(loop)}
-function sync(){scene.setAttribute('preserveAspectRatio',matchMedia('(max-width:760px)').matches?'xMidYMid meet':'xMaxYMax slice');if(active()&&!raf){last=0;raf=requestAnimationFrame(loop)}else if(!active()&&raf){cancelAnimationFrame(raf);raf=0;last=0}}
-for(const p of crew){if(p.path.length>1){p.action=p.path[0][4]||'read';p.delay=0;if(p.path[0][5])p.face=p.path[0][5]}render(p,0,p.path.length>1)}
-renderTrain(0);
+function sync(){
+ writeAttr(scene,'preserveAspectRatio',smallCover()?'xMidYMid meet':'xMaxYMax slice');
+ upgradeResolution();
+ if(active()){
+   if(!raf){last=0;raf=requestAnimationFrame(loop)}
+   scheduleWarmup();
+ }else{
+   if(raf){cancelAnimationFrame(raf);raf=0;last=0}
+   cancelWarmup();
+ }
+}
+for(const p of crew){if(p.path.length>1){p.action=p.path[0][4]||'read';p.delay=0;if(p.path[0][5])p.face=p.path[0][5]}render(p,0,p.path.length>1);if(!p.current)sprite(p,p.name)}
+initializing=false;renderTrain(0);
 document.addEventListener('visibilitychange',sync);window.addEventListener('resize',sync,{passive:true});reduced.addEventListener('change',sync);new MutationObserver(sync).observe(document.body,{attributes:true,attributeFilter:['class']});sync();
 })();
 }
@@ -242,7 +352,7 @@ document.addEventListener('visibilitychange',sync);window.addEventListener('resi
 const keys=['packet-tracer','windows-ad','linux-web','aws-infrastructure'],names=['Network','Windows','Linux','AWS'];
 let observer=null,busy=false;
 function getRoute(){const r=location.hash.slice(1).split('/');return {page:r[0]==='index'?'index':r[0]==='project'&&keys.includes(r[1])?'project':'portfolio',id:r[1],section:r[0]==='portfolio'?r[1]:null}}
-function mount(shared){observer?.disconnect();const r=getRoute();window.ATLAS_PROJECT=r.page==='project'?r.id:null;document.body.innerHTML=pages[r.page];initPage();if(r.page==='index'){startCrew();return;}const bar=document.querySelector('.atlasbar');const note=document.createElement('span');note.className='ux-preview';note.textContent='UX PREVIEW';bar.append(note);
+function mount(shared){observer?.disconnect();const r=getRoute();window.ATLAS_PROJECT=r.page==='project'?r.id:null;const hero=r.page==='index'?initialHero():null;document.body.innerHTML=hero?pages.index.replace('__ATLAS_HERO__',hero.href):pages[r.page];initPage();if(r.page==='index'){startCrew(hero);return;}const bar=document.querySelector('.atlasbar');const note=document.createElement('span');note.className='ux-preview';note.textContent='UX PREVIEW';bar.append(note);
 if(r.page==='portfolio'){document.title='HOJUN — Portfolio Atlas Monograph';document.querySelectorAll('.project').forEach((a,i)=>{a.dataset.project=keys[i];if(shared===keys[i])a.querySelector('img').style.viewTransitionName='project-art'});}
 else{const i=keys.indexOf(r.id),c=document.querySelector('#case');const top=document.createElement('div');top.className='case-top';top.innerHTML='<a href="portfolio.html">← PROJECT INDEX</a><span class="case-index">PROJECT '+String(i+1).padStart(2,'0')+' / 04</span>';c.prepend(top);const art=c.querySelector('.casehead img');if(shared===r.id)art.style.viewTransitionName='project-art';c.querySelectorAll('.record').forEach(e=>{if(e.textContent.includes('추가할 항목입니다.')){const n=document.createElement('span');n.className='pending-note';n.textContent='자료 추가 예정 / RESERVED';e.append(n)}});const footer=document.createElement('nav');footer.className='case-footer';footer.setAttribute('aria-label','이전 및 다음 프로젝트');footer.innerHTML=(i>0?'<a href="project.html?id='+keys[i-1]+'">← PREVIOUS<strong>'+names[i-1]+'</strong></a>':'<a href="portfolio.html">← BACK<strong>Project index</strong></a>')+(i<3?'<a href="project.html?id='+keys[i+1]+'">NEXT →<strong>'+names[i+1]+'</strong></a>':'<a href="portfolio.html">INDEX →<strong>All projects</strong></a>');c.append(footer);}
 if(r.page==='portfolio'){

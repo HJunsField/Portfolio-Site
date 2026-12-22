@@ -25,11 +25,17 @@ python tools/build.py
 python tools/check.py
 ```
 
-`dist/UNSEEN.html` 파일을 생성한다. 단일 파일은 이미지와 폰트를 포함하고 있으며, 기존 실험 페이지 HTML과 혼동하지 않는다. 생성물은 gitignore 처리하며, 필요하면 별도 배포 아티팩트로 전달한다.
+`dist/UNSEEN.html` 파일을 생성한다. 단일 파일은 원본 이미지와 폰트를 포함하고 있으며, 기존 실험 페이지 HTML과 혼동하지 않는다. 생성물은 gitignore 처리하며, 필요하면 별도 배포 아티팩트로 전달한다.
 
 ## Nginx 배포
 
 정적 호스팅에 `index.html`, `styles.css`, `app.js`, `portfolio.html`, `project.html`, `assets/`를 배치한다. 서비스 경로가 하위 디렉터리여도 상대 경로를 사용한다. 기본 index 문서가 `index.html`인지 확인하고, URL에서 각 해시 경로 및 레거시 리다이렉트를 직접 검증한다. 서버 구성 파일을 임의로 덮어쓰지 않는다.
+
+### 전송 최적화
+- 모듈 소스는 화면 크기에 맞는 파생 이미지를 사용한다. 원본과 파생 파일 모두 같은 상대 경로 구조로 배치한다.
+- GitHub Pages는 이 프로젝트 소스에서 임의 캐시 헤더를 구성하는 대상이 아니다. 해당 호스팅의 정책을 따른다. 압축 설정을 적용했다고 단정하지 않는다.
+- Nginx 등 직접 관리하는 정적 웹서버에서 text/html, text/css, JavaScript 텍스트의 gzip/brotli를 서버 기능과 운영 승인 범위 내에서 검토한다. WebP/WOFF2는 이미 압축되어 재압축 효과를 기대하지 않는다. HTML과 동일 URL의 변경이 가능한 CSS/JS에 무조건 장기 immutable 캐시를 적용하지 않는다. 배포 후 응답 헤더와 최신 파일 반영을 직접 검증한다.
+- [성능 기준](PERFORMANCE.md)에 따라 첫 로드 전송량과 화면·동선·모션을 같은 환경에서 먼저 비교한다.
 
 ### 배포 전 체크
 

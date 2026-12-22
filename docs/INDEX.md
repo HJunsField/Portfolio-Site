@@ -9,6 +9,7 @@
 | 페이지 전환, 모션, 데이터 수정 | [ARCHITECTURE](ARCHITECTURE.md) | `app.js` |
 | 기술 사례 작성 및 증빙 추가 | [EVIDENCE](EVIDENCE.md) | `profile`, `projects`, `caseStudy` |
 | 실행, 정적 배포, 단일 파일 생성 | [RUNBOOK](RUNBOOK.md) | `tools/build.py`, `tools/asset-manifest.json` |
+| 경량화 · 성능 기준 | [PERFORMANCE](PERFORMANCE.md) | 반응형 이미지, 프레임 준비, 정적 전송 |
 | 테스트 · 화면 검증 | [VERIFICATION](VERIFICATION.md) | `tools/check.py` |
 | 새 개발 세션 시작 | [HANDOFF](../HANDOFF.md), [AGENTS](../AGENTS.md) | 작업 범위에 해당하는 파일만 확인 |
 

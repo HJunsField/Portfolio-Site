@@ -1,6 +1,8 @@
 {
-  "version": "UNSEEN v21",
+  "version": "UNSEEN v21-public.2",
   "upstream_index_sha256": "35b6a56513208e5fcc811533fa3e5f71f12259abf320e1f1dfd89d45746afc88",
-  "expected_standalone_sha256": "d958c55caca7790288f3bd90f20e61b5ff398547900a348f8a5ec1736524e243",
-  "notes": "Public copy uses pseudonymous lab labels, conservative evidence wording. Original deployed site unchanged."
+  "expected_standalone_sha256": "07dd5a06531b5e35fdd91087c10cb02a89d14133d5a512f57f3a231fc248ec47",
+  "notes": "Public copy uses pseudonymous lab labels; responsive image optimization retains exact original art, and portable build embeds originals. Original separate Sites deployment unchanged.",
+  "previous_standalone_sha256": "d958c55caca7790288f3bd90f20e61b5ff398547900a348f8a5ec1736524e243",
+  "base_repository_commit": "265939e756354832383b80db215e452295190629"
 }

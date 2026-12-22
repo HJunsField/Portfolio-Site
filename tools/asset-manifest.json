@@ -382,5 +382,33 @@
     "sha256": "72865d19f0687c5f7165440926a7c9a419bf3b35b6cb8c360549ab7bc72a9d87",
     "bytes": 15814,
     "occurrences": 1
+  },
+  "assets/responsive/atlas-hero-768.webp": {
+    "mime": "image/webp",
+    "sha256": "bedde5135f0e2b2840e29ba600ae869e30ec9ab1f25e43df8120afc76ebf29be",
+    "bytes": 198484,
+    "occurrences": 1,
+    "portable": false
+  },
+  "assets/responsive/rail-shuttle-440.webp": {
+    "mime": "image/webp",
+    "sha256": "af30e9b3ca7a18f19ff4bda6711e0c5a2a241ec511da9ab2c40855d6e70933d7",
+    "bytes": 34220,
+    "occurrences": 1,
+    "portable": false
+  },
+  "assets/responsive/atlas-hero-1152.webp": {
+    "mime": "image/webp",
+    "sha256": "3e8de5eb1efd722b54f63f2cbae9a5e7e7ba913767bfc053b791da4ad422cc5d",
+    "bytes": 442294,
+    "occurrences": 1,
+    "portable": false
+  },
+  "assets/responsive/rail-shuttle-720.webp": {
+    "mime": "image/webp",
+    "sha256": "e0c0b4ce6cb8c112f9849ab88aefd393c490d17169d3437d920d7705b475da36",
+    "bytes": 88336,
+    "occurrences": 1,
+    "portable": false
   }
 }

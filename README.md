@@ -18,7 +18,7 @@
 | 구현 | HTML5 · CSS · Vanilla JavaScript · SVG |
 | 데이터 | 브라우저 내 정적 프로젝트 데이터, 별도 API·DB 없음 |
 | 배포 | 정적 웹서버에서 제공 가능, 단일 HTML 빌드 지원 |
-| 기준 버전 | UNSEEN v21 공개용 소스 정리본 |
+| 기준 버전 | UNSEEN v21-public.2 경량화 소스 |
 
 ## 주요 기능
 
@@ -113,7 +113,7 @@ GitHub Pages 또는 Nginx 등 정적 호스팅에서 저장소의 공개 웹 파
 python tools/check.py
 ```
 
-[검증 범위 및 결과](docs/VERIFICATION.md) · [실습 증빙 기준](docs/EVIDENCE.md)
+[검증 범위 및 결과](docs/VERIFICATION.md) · [실습 증빙 기준](docs/EVIDENCE.md) · [경량화·성능 기준](docs/PERFORMANCE.md)
 
 ## 개발 기록 및 인수 문서
 
@@ -124,7 +124,8 @@ python tools/check.py
 | [구현 구조 및 소스 탐색](docs/ARCHITECTURE.md) | 화면·데이터·라우팅·SVG 애니메이션 구성 |
 | [실행 및 배포](docs/RUNBOOK.md) | 개발·빌드·서버 제공·배포 점검 |
 | [후속 작업 및 인수](HANDOFF.md) | 현재 상태, 수정·검증 순서 |
-| [변경 기록](CHANGELOG.md) | v21 기준 공개용 정리 |
+| [성능 기준](docs/PERFORMANCE.md) | 이미지 전송량, 반응형 파생 이미지, 모션과 검증 범위 |
+| [변경 기록](CHANGELOG.md) | v21 기준 공개용 정리 및 경량화 |
 
 ## 저작권 및 참고
 

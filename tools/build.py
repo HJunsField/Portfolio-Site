@@ -14,6 +14,8 @@ html=(p/"index.html").read_text()
 html=html.replace('<link rel="stylesheet" href="styles.css">','<style>'+(p/"styles.css").read_text()+'</style>')
 html=html.replace('<script src="app.js"></script>','<script>'+(p/"app.js").read_text()+'</script>')
 for name,meta in sorted(manifest.items(),key=lambda item:-len(item[0])):
+    # Responsive derivatives are modular-only; embedded originals are selected without network.
+    if meta.get("portable") is False: continue
     data=(p/name).read_bytes()
     if hashlib.sha256(data).hexdigest()!=meta["sha256"]:
         print("NOTE: asset updated:",name)
