@@ -1,0 +1,386 @@
+{
+  "assets/archivo.woff2": {
+    "mime": "font/woff2",
+    "sha256": "8f704806dbedeaaeca334b11ec348bc3ac3a439d6431544b3afb54f534ee4967",
+    "bytes": 34928,
+    "occurrences": 1
+  },
+  "assets/space-mono.woff2": {
+    "mime": "font/woff2",
+    "sha256": "fb4a81a2d0a893e5c38c394a7e716a1cef0b24610a0af49c96f6d529bd66bf2b",
+    "bytes": 16520,
+    "occurrences": 1
+  },
+  "assets/atlas-atlas-sidebar.webp": {
+    "mime": "image/webp",
+    "sha256": "9454fc345b8a46c4040da8c8f62d5147b48e5aeb43a0868a58ae4ec9a7e0c1cd",
+    "bytes": 10486,
+    "occurrences": 2
+  },
+  "assets/atlas-hero.webp": {
+    "mime": "image/webp",
+    "sha256": "570860dda13a9a1b7bc0b72d7fc0b006425062ab2b55b2ac4e09c4e8233948eb",
+    "bytes": 734992,
+    "occurrences": 1
+  },
+  "assets/project/network-v21.webp": {
+    "mime": "image/webp",
+    "sha256": "1e8cfae96c34f10fd2cd4289f06bd308b4bcfb052568a5dadfb65b9c95850ad0",
+    "bytes": 82036,
+    "occurrences": 1
+  },
+  "assets/project/windows-v21.webp": {
+    "mime": "image/webp",
+    "sha256": "a9b48e8a059bad126fd20b1183c2f73173298d1d691dc302c224b6f93ca26e28",
+    "bytes": 115826,
+    "occurrences": 1
+  },
+  "assets/project/linux-v21.webp": {
+    "mime": "image/webp",
+    "sha256": "e0d3f9a157c846ab02d230de720513f7a2dfde63a79f0a0d1c13a186da11f60a",
+    "bytes": 79518,
+    "occurrences": 1
+  },
+  "assets/project/aws-v21.webp": {
+    "mime": "image/webp",
+    "sha256": "c0017fd072a017bf8080fd42c0e3e43bf7be631000050f22587c0aec12068483",
+    "bytes": 242720,
+    "occurrences": 1
+  },
+  "assets/crew/rail-shuttle-perspective.webp": {
+    "mime": "image/webp",
+    "sha256": "2759d0a006a8e09fd4fb31b4cd89891776c24edf6b6d74934aa06d56ff1d0adf",
+    "bytes": 202860,
+    "occurrences": 1
+  },
+  "assets/crew/walk2.webp": {
+    "mime": "image/webp",
+    "sha256": "60510530fcba67ba6e1041565c6e45974e6d14768003af732b28d0c4027a0d03",
+    "bytes": 15092,
+    "occurrences": 1
+  },
+  "assets/crew/descend3.webp": {
+    "mime": "image/webp",
+    "sha256": "7c5eb3e4e1d66b92e6accc9b888826757f2b0d79fec657b0491737f3690de1aa",
+    "bytes": 13322,
+    "occurrences": 1
+  },
+  "assets/crew/alt-walk1.webp": {
+    "mime": "image/webp",
+    "sha256": "53e52be33934ebd2d32e04ee75424d7b4d33554290cdfc96d8da1fbab8832138",
+    "bytes": 19220,
+    "occurrences": 1
+  },
+  "assets/crew/idle2.webp": {
+    "mime": "image/webp",
+    "sha256": "0ee23b71b12cab43474b0efe1391014c77bcd9a4bcc32ad959f5fae7ef34fd7a",
+    "bytes": 12374,
+    "occurrences": 1
+  },
+  "assets/crew/walk5.webp": {
+    "mime": "image/webp",
+    "sha256": "09640963a0cdd98015a3ebaa5d7fe51a43c37554db52fa181418b5b50bdb7968",
+    "bytes": 15582,
+    "occurrences": 1
+  },
+  "assets/crew/idle3.webp": {
+    "mime": "image/webp",
+    "sha256": "051b3e2a4cc3dc480316428723984235d459ad44f1070f26576a6844c91ea05f",
+    "bytes": 11450,
+    "occurrences": 1
+  },
+  "assets/crew/climb2.webp": {
+    "mime": "image/webp",
+    "sha256": "b7d9d6a3443647b70bd239b277ca373631081aca4d171e8f6b54787b05da0582",
+    "bytes": 18312,
+    "occurrences": 1
+  },
+  "assets/crew/descend0.webp": {
+    "mime": "image/webp",
+    "sha256": "102efbea1ec0e67adb6ba9adfbd9785ff88a6d625000d1a99e71a9348e26f662",
+    "bytes": 14892,
+    "occurrences": 1
+  },
+  "assets/crew/alt-walk3.webp": {
+    "mime": "image/webp",
+    "sha256": "7aa24e0faa68f2c34eb5d873e59f7262a790650c52b11c796a99b52c90c40c39",
+    "bytes": 17772,
+    "occurrences": 1
+  },
+  "assets/crew/idle6.webp": {
+    "mime": "image/webp",
+    "sha256": "331ff28e03c11c9f813e49a1f608659b2ec8d29f0094b4af75d29bfc5e5fd921",
+    "bytes": 12662,
+    "occurrences": 1
+  },
+  "assets/crew/rack0.webp": {
+    "mime": "image/webp",
+    "sha256": "bd9438c2fdff0dc6668e8bcb4ae2adbc9909f1aac67d8752325ef9fabacd5064",
+    "bytes": 12050,
+    "occurrences": 1
+  },
+  "assets/crew/idle1.webp": {
+    "mime": "image/webp",
+    "sha256": "5e84267a89edd9b65241ab20cd478442f25c58cff8a3b0fdfc3188fb8ee12b84",
+    "bytes": 12888,
+    "occurrences": 1
+  },
+  "assets/crew/descend2.webp": {
+    "mime": "image/webp",
+    "sha256": "05568847c82ec31f8fcfd4912e5a6204a530a65dec6ef1aabf2786d8c99fbe70",
+    "bytes": 12962,
+    "occurrences": 1
+  },
+  "assets/crew/inspect.webp": {
+    "mime": "image/webp",
+    "sha256": "939e044bf1c45d2fff1b7eebfcbff2720df561cdfb32809b82cb59edbd3953fe",
+    "bytes": 26348,
+    "occurrences": 1
+  },
+  "assets/crew/talk-a.webp": {
+    "mime": "image/webp",
+    "sha256": "4f4d0403ed8c8f333dd67ab9d0de8de613ee9ea0636684eb77e18fa04b893f37",
+    "bytes": 13136,
+    "occurrences": 1
+  },
+  "assets/crew/coffee.webp": {
+    "mime": "image/webp",
+    "sha256": "8745204222dae0b79cb0d94a762f5e777e6877e2bdf26324d090a3ffd8226a0c",
+    "bytes": 16538,
+    "occurrences": 1
+  },
+  "assets/crew/alt-walk0.webp": {
+    "mime": "image/webp",
+    "sha256": "416f05264d7c830ca2ca29ea49b3031ebdfd2ababb768e4c159917c5eec80a90",
+    "bytes": 16496,
+    "occurrences": 1
+  },
+  "assets/crew/descend4.webp": {
+    "mime": "image/webp",
+    "sha256": "b39992e84a942d5b604212ae3e9a193f2ba4b62b6108aa1a5f52fa013194d111",
+    "bytes": 13716,
+    "occurrences": 1
+  },
+  "assets/crew/car-in.webp": {
+    "mime": "image/webp",
+    "sha256": "728735ca349b6c623f8242ba2a2c2411ba58de4f8798d25cbd642c29b22e974a",
+    "bytes": 19108,
+    "occurrences": 1
+  },
+  "assets/crew/descend5.webp": {
+    "mime": "image/webp",
+    "sha256": "2134a8fcd73d903699e726e05ddab722e093b24d6239d7f46077c4ab507569e1",
+    "bytes": 12574,
+    "occurrences": 1
+  },
+  "assets/crew/idle5.webp": {
+    "mime": "image/webp",
+    "sha256": "6813485113a407fda9f81f457f2ed249ecbbe72bbb4f9811fff8865c786ec795",
+    "bytes": 13188,
+    "occurrences": 1
+  },
+  "assets/crew/walk4.webp": {
+    "mime": "image/webp",
+    "sha256": "d1cc674cdf165bd37479848342c352fc7cacc071f1a23f068e2979d68b23741e",
+    "bytes": 18842,
+    "occurrences": 1
+  },
+  "assets/crew/climb3.webp": {
+    "mime": "image/webp",
+    "sha256": "51dd8d71517a02c8a63403e5d9607f596c9a6b318145503f31355dd676845639",
+    "bytes": 17166,
+    "occurrences": 1
+  },
+  "assets/crew/stride.webp": {
+    "mime": "image/webp",
+    "sha256": "64562655664e6ac0526e1e06487afd11c3f6f90aef3f465670a7e1ad283075b1",
+    "bytes": 17656,
+    "occurrences": 1
+  },
+  "assets/crew/tech-new.webp": {
+    "mime": "image/webp",
+    "sha256": "015b6239dddf8994420497251b5b36cc0ee80cdab0172438c41e9188280673dc",
+    "bytes": 20150,
+    "occurrences": 1
+  },
+  "assets/crew/climb1.webp": {
+    "mime": "image/webp",
+    "sha256": "a738f5a7397090ae77e6be46ead41d976544c282275b5287bb7ae5ea7dfa8c77",
+    "bytes": 17610,
+    "occurrences": 1
+  },
+  "assets/crew/tech-walk1.webp": {
+    "mime": "image/webp",
+    "sha256": "3fde4fcb5ae556cb15bef3b73239a78a05b7203fc56cf9fba2bcbc01d0e63dbb",
+    "bytes": 18266,
+    "occurrences": 1
+  },
+  "assets/crew/alt-walk2.webp": {
+    "mime": "image/webp",
+    "sha256": "f34fc315cd67d7bc2680236e135df7fcf8f506a004dbde0d6a8968adef913f51",
+    "bytes": 17674,
+    "occurrences": 1
+  },
+  "assets/crew/car-out.webp": {
+    "mime": "image/webp",
+    "sha256": "0b9550e4c7ba3eb91f45a8f46053516bc2a24a24526fbea57f5d4ad39ca63c30",
+    "bytes": 23162,
+    "occurrences": 1
+  },
+  "assets/crew/idle0.webp": {
+    "mime": "image/webp",
+    "sha256": "aefcb2955652f39ba24f7c4827140ddb24d36e8400e20a041647a708707b16a6",
+    "bytes": 11410,
+    "occurrences": 1
+  },
+  "assets/crew/walk6.webp": {
+    "mime": "image/webp",
+    "sha256": "c4ec545fd3831b356f6d0c0d810359ad9673947527386e454393e9559f618082",
+    "bytes": 14090,
+    "occurrences": 1
+  },
+  "assets/crew/rack2.webp": {
+    "mime": "image/webp",
+    "sha256": "9ae92680d02adcebd652758c091abb671617e4b05159d5911f0cd0d2f3414fa3",
+    "bytes": 12238,
+    "occurrences": 1
+  },
+  "assets/crew/rack1.webp": {
+    "mime": "image/webp",
+    "sha256": "bcb7e88fe66f52639f820c21a18ea3da7d3962e905bdb8ae139ef199fc26f289",
+    "bytes": 12110,
+    "occurrences": 1
+  },
+  "assets/crew/stairs-down.webp": {
+    "mime": "image/webp",
+    "sha256": "97f24ea7c6053e3fbc1876e99979f3e70ccece6fe5efeedee7af6eccc60c4ed8",
+    "bytes": 18594,
+    "occurrences": 1
+  },
+  "assets/crew/tech-walk0.webp": {
+    "mime": "image/webp",
+    "sha256": "0f1947680458093f9ffe9e0f796ce97dcba6cc2725213b0e0258590a1e0e0f58",
+    "bytes": 16364,
+    "occurrences": 1
+  },
+  "assets/crew/descend6.webp": {
+    "mime": "image/webp",
+    "sha256": "5ad4b9b538fee28a3c2c570f9d2da723d39fc1d1fe1673fcffb76dcb1b6823e1",
+    "bytes": 14058,
+    "occurrences": 1
+  },
+  "assets/crew/clipboard.webp": {
+    "mime": "image/webp",
+    "sha256": "267e87ce3b8a10b157688e0b947f4de5f8f5bf08d0de64cbf3355b586d978bb5",
+    "bytes": 13868,
+    "occurrences": 1
+  },
+  "assets/crew/man-new.webp": {
+    "mime": "image/webp",
+    "sha256": "c5180528c7d81b684c9077c7d90c28c2735009086c80820d217c6ffb6e7b54da",
+    "bytes": 19904,
+    "occurrences": 1
+  },
+  "assets/crew/woman-new.webp": {
+    "mime": "image/webp",
+    "sha256": "6ef976f3749953ca1be18c3f01185947f5bf0468c1bbe0f37ccba854a3a7b403",
+    "bytes": 21772,
+    "occurrences": 1
+  },
+  "assets/crew/walk3.webp": {
+    "mime": "image/webp",
+    "sha256": "652ff1a30be8c721a277a528a72ed69fa7b357d00e364495f7e903de368bd68d",
+    "bytes": 15196,
+    "occurrences": 1
+  },
+  "assets/crew/talk-b.webp": {
+    "mime": "image/webp",
+    "sha256": "0d75e030a0101a44c11c4d4ed5c27466ef61df1a3902e8aee52199814a86d17a",
+    "bytes": 16622,
+    "occurrences": 1
+  },
+  "assets/crew/climb0.webp": {
+    "mime": "image/webp",
+    "sha256": "8fecc97f2345ebac1c6abeaaaf158e7b974affacc1c0462331578a7669393e10",
+    "bytes": 16556,
+    "occurrences": 1
+  },
+  "assets/crew/phone.webp": {
+    "mime": "image/webp",
+    "sha256": "64a58341722c88ecd83c41d84daabfdf5f88eb2cfc2b6d35ed85ac19788d5e4e",
+    "bytes": 15852,
+    "occurrences": 1
+  },
+  "assets/crew/tech-walk2.webp": {
+    "mime": "image/webp",
+    "sha256": "ec7fa359c31bac8bc504acf13f45c22a6c5af3c274ed9d92e3408e336cca6bad",
+    "bytes": 18162,
+    "occurrences": 1
+  },
+  "assets/crew/rack3.webp": {
+    "mime": "image/webp",
+    "sha256": "79b137b59f850b32f1b282f426f2f74f163b3490109800c08ce0b33fdbf44333",
+    "bytes": 11750,
+    "occurrences": 1
+  },
+  "assets/crew/stairs-up.webp": {
+    "mime": "image/webp",
+    "sha256": "c5706b6186d0b716b67cb9336fa1fdbd1e7bee05c6a84131e0bbd13f64e8f521",
+    "bytes": 19586,
+    "occurrences": 1
+  },
+  "assets/crew/tech-walk3.webp": {
+    "mime": "image/webp",
+    "sha256": "5e42502ebe5b2e499bb6207689447789965989d7aaf8cc1d75d4e48143f7c866",
+    "bytes": 17758,
+    "occurrences": 1
+  },
+  "assets/crew/walk7.webp": {
+    "mime": "image/webp",
+    "sha256": "069ab3101aa59cdc5267b78120724e809d5c886cf13cd925c57a9d154bd185f9",
+    "bytes": 14054,
+    "occurrences": 1
+  },
+  "assets/crew/idle7.webp": {
+    "mime": "image/webp",
+    "sha256": "3f415b157e361371560900aba1c52f3398d47dbfdf1ca6ef7847b4f1420734bd",
+    "bytes": 11762,
+    "occurrences": 1
+  },
+  "assets/crew/descend1.webp": {
+    "mime": "image/webp",
+    "sha256": "ed005c22f41e44107f37c09025ebb10a90e29576dc9071dadade544474b1f8b4",
+    "bytes": 13142,
+    "occurrences": 1
+  },
+  "assets/crew/check.webp": {
+    "mime": "image/webp",
+    "sha256": "d383d98d17d236352c1a268635fdf40ada505fe28114379bb7150dd9f6c246be",
+    "bytes": 22210,
+    "occurrences": 1
+  },
+  "assets/crew/idle4.webp": {
+    "mime": "image/webp",
+    "sha256": "339394e4bd83500e6ccaa96414b8895d18c41fd7dff4da1288dcf5807df6824e",
+    "bytes": 11634,
+    "occurrences": 1
+  },
+  "assets/crew/descend7.webp": {
+    "mime": "image/webp",
+    "sha256": "34712f79b90a4a8235363357945ff5f9d6b4134a0ebc1842ad6771724556711f",
+    "bytes": 14114,
+    "occurrences": 1
+  },
+  "assets/crew/walk0.webp": {
+    "mime": "image/webp",
+    "sha256": "92f85fbb78bd30e81b77a9023c3204fdaaf2c2a34161d2cec16ad7d36fb2e9e7",
+    "bytes": 19168,
+    "occurrences": 1
+  },
+  "assets/crew/walk1.webp": {
+    "mime": "image/webp",
+    "sha256": "72865d19f0687c5f7165440926a7c9a419bf3b35b6cb8c360549ab7bc72a9d87",
+    "bytes": 15814,
+    "occurrences": 1
+  }
+}
