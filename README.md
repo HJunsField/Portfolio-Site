@@ -3,6 +3,8 @@
 **Engineering the invisible.**  
 이호준 · Network / Infrastructure / Security
 
+**[Live Demo · 포트폴리오 바로가기](https://hjunsfield.github.io/Portfolio-Site/)**
+
 네트워크와 시스템 인프라 경험을 소개하는 개인 포트폴리오 웹사이트입니다. 눈에 보이지 않는 인프라의 역할을 산 내부의 설비와 작업 동선으로 표현하고, 실습 프로젝트는 기술 구성과 수행 상태 중심의 사례 연구로 정리했습니다.
 
 ![UNSEEN 데스크톱 첫 화면](docs/screenshots/01-cover-desktop.webp)
